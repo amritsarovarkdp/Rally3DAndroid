@@ -38,7 +38,7 @@ jobs:
       - name: Build APK
         run: gradle --no-daemon assembleDebug
 
-      - name: Upload APK
+      - name: Upload APk
         uses: actions/upload-artifact@v4
         with:
           name: Rally3D-debug-apk
